@@ -1,0 +1,638 @@
+{
+  "channelLetters": {
+    "uprightPricePerInch": {
+      "depth3": "14",
+      "depth5": "14"
+    },
+    "fabPricePerInch": {
+      "depth3": "30",
+      "depth5": "50"
+    },
+    "dualPricePerInch": {
+      "depth3": "60",
+      "depth5": "100"
+    },
+    "racewayPerFoot": {
+      "5": "45",
+      "8": "60",
+      "12": "80",
+      "24": "120"
+    },
+    "illuminationPerFoot": "1",
+    "backerPricing": {
+      "pricePerSqft": "50",
+      "pricePerInchDepth": "1"
+    },
+    "backerPanelPerSqFt": "50",
+    "permitEngineering": "650"
+  },
+  "adaMaterialPricing": {
+    "Acrylic": {
+      "1": "340",
+      "1/8": "180",
+      "1/4": "210",
+      "1/2": "260",
+      "3/4": "300",
+      "Settings to add more": "",
+      "1/4*": "210"
+    },
+    "Polycarbonate": {
+      "1": "360",
+      "1/8": "195",
+      "1/4": "225",
+      "1/2": "280",
+      "3/4": "320",
+      "Settings to add more": ""
+    },
+    "Aluminum": {
+      "1": "500",
+      "1/8": "260",
+      "1/4": "300",
+      "1/2": "380",
+      "3/4": "440",
+      ".040": "210",
+      ".063": "225",
+      ".080": "240",
+      "Settings to add more": ""
+    },
+    "Dibond": {
+      "1/8”": "190",
+      "4mil": "200",
+      "1/4”": "220",
+      "Settings to add more": ""
+    },
+    "Steel": {
+      "Settings to add more": ""
+    }
+  },
+  "materialMountingPricing": {
+    "d/s tape": ".22",
+    "pins": "1",
+    "screws": "0.50",
+    "standoffs": "12",
+    "None": "0"
+  },
+  "adaMountingPricing": {
+    "None": "0",
+    "d/s tape": "1.50",
+    "pins": "1",
+    "screws": "1",
+    "Standoffs": "12",
+    "Tape": "1.50"
+  },
+  "vehicleWrapPricing": {
+    "3M": "14",
+    "Color Change  - Basic": "14",
+    "Cut Decals": "12",
+    "Avery": "13",
+    "Perforated Windows": "11",
+    "vehicleWash": "125",
+    "wrapRemoval": "5",
+    "Avery MPI1005": "13",
+    "Avery Colors": "15",
+    "3M print": "14",
+    "3M color change ": "16",
+    "Removal only": "6"
+  },
+  "adhesivePricing": {
+    "3M": "12",
+    "Avery": "11",
+    "Oracal": "9",
+    "Frosted": "10",
+    "3M ij40c ": "22",
+    "Mpi2903 ": "12",
+    "Mpi2611 wall film": "14",
+    "3M black label jarhead": "11",
+    "GenForm830 s365": "11",
+    "Perforated 70/30": "22"
+  },
+  "paintingPricing": {
+    "Single Color": "12",
+    "Multi-Color": "18",
+    "Clear Coat": "6"
+  },
+  "materialPricing": {
+    "Acrylic": {
+      "3/16”": "12",
+      "1/2”": "32",
+      "3/4”": "48",
+      "1”": "64",
+      "Settings to add more": ""
+    },
+    "Aluminum": {
+      ".032": "2.25",
+      ".040": "2.625",
+      ".063": "3.75",
+      ".080": "4.75",
+      "Settings to add more": ""
+    },
+    "CorrugatedPlastic": {
+      "4mil": "2.50",
+      "10mil": "5",
+      "Settings to add more": ""
+    },
+    "Durabond": {
+      "1/8”": "6",
+      "1/4”": "9",
+      "Settings to add more": ""
+    },
+    "FoamUltraboard": {
+      "Foam": "50",
+      "Thick": "15.4",
+      "Thin": "5",
+      "Settings to add more": ""
+    },
+    "Sintra": {
+      "3mm": "3.50",
+      "6mm": "6",
+      "1/2”": "11"
+    },
+    "Magnet": {
+      "Magnet 13oz": "36",
+      "Syosset price": "30"
+    },
+    "MDO": {
+      "1/2”": "6",
+      "3/4”": "8"
+    },
+    "Canvas": {
+      "20": "25"
+    },
+    "Steel": {
+      "22gauge": "7.5"
+    },
+    "Styrene ": {
+      ".040": "13.44"
+    },
+    "Styrene pieces": {
+      ".040": "71.86"
+    },
+    "Komacel": {
+      "1": "9.50"
+    }
+  },
+  "markupPercentage": "0",
+  "taxPercentage": "0",
+  "cleaningServicePrice": "15",
+  "laborRates": [
+    {
+      "id": "1788350788301",
+      "name": "On foot",
+      "rate": "75"
+    },
+    {
+      "id": "1788350808303",
+      "name": "Ladders up to 18ft",
+      "rate": "150"
+    },
+    {
+      "id": "1788350828655",
+      "name": "Electrical work",
+      "rate": "150"
+    },
+    {
+      "id": "1788350874956",
+      "name": "Truck operator",
+      "rate": "200"
+    },
+    {
+      "id": "1788350902506",
+      "name": "Day rate (1hr)",
+      "rate": "250"
+    }
+  ],
+  "profiles": {
+    "My Profile": {
+      "channelLetters": {
+        "uprightPricePerInch": {
+          "depth3": "14",
+          "depth5": "14"
+        },
+        "fabPricePerInch": {
+          "depth3": "30",
+          "depth5": "50"
+        },
+        "dualPricePerInch": {
+          "depth3": "60",
+          "depth5": "100"
+        },
+        "racewayPerFoot": {
+          "5": "45",
+          "8": "60",
+          "12": "80",
+          "24": "120"
+        },
+        "illuminationPerFoot": "1",
+        "backerPricing": {
+          "pricePerSqft": "50",
+          "pricePerInchDepth": "1"
+        },
+        "backerPanelPerSqFt": "50",
+        "permitEngineering": "650"
+      },
+      "adaMaterialPricing": {
+        "Acrylic": {
+          "1": "340",
+          "1/8": "180",
+          "1/4": "210",
+          "1/2": "260",
+          "3/4": "300",
+          "Settings to add more": "",
+          "1/4*": "210"
+        },
+        "Polycarbonate": {
+          "1": "360",
+          "1/8": "195",
+          "1/4": "225",
+          "1/2": "280",
+          "3/4": "320",
+          "Settings to add more": ""
+        },
+        "Aluminum": {
+          "1": "500",
+          "1/8": "260",
+          "1/4": "300",
+          "1/2": "380",
+          "3/4": "440",
+          ".040": "210",
+          ".063": "225",
+          ".080": "240",
+          "Settings to add more": ""
+        },
+        "Dibond": {
+          "1/8”": "190",
+          "4mil": "200",
+          "1/4”": "220",
+          "Settings to add more": ""
+        },
+        "Steel": {
+          "Settings to add more": ""
+        }
+      },
+      "materialMountingPricing": {
+        "d/s tape": ".22",
+        "pins": "1",
+        "screws": "0.50",
+        "standoffs": "12",
+        "None": "0"
+      },
+      "adaMountingPricing": {
+        "None": "0",
+        "d/s tape": "1.50",
+        "pins": "1",
+        "screws": "1",
+        "Standoffs": "12",
+        "Tape": "1.50"
+      },
+      "vehicleWrapPricing": {
+        "3M": "14",
+        "Color Change  - Basic": "14",
+        "Cut Decals": "12",
+        "Avery": "13",
+        "Perforated Windows": "11",
+        "vehicleWash": "125",
+        "wrapRemoval": "5",
+        "Avery MPI1005": "13",
+        "Avery Colors": "15",
+        "3M print": "14",
+        "3M color change ": "16",
+        "Removal only": "6"
+      },
+      "adhesivePricing": {
+        "3M": "12",
+        "Avery": "11",
+        "Oracal": "9",
+        "Frosted": "10",
+        "3M ij40c ": "22",
+        "Mpi2903 ": "12",
+        "Mpi2611 wall film": "14",
+        "3M black label jarhead": "11",
+        "GenForm830 s365": "11",
+        "Perforated 70/30": "22"
+      },
+      "paintingPricing": {
+        "Single Color": "12",
+        "Multi-Color": "18",
+        "Clear Coat": "6"
+      },
+      "materialPricing": {
+        "Acrylic": {
+          "3/16”": "12",
+          "1/2”": "32",
+          "3/4”": "48",
+          "1”": "64",
+          "Settings to add more": ""
+        },
+        "Aluminum": {
+          ".032": "2.25",
+          ".040": "2.625",
+          ".063": "3.75",
+          ".080": "4.75",
+          "Settings to add more": ""
+        },
+        "CorrugatedPlastic": {
+          "4mil": "2.50",
+          "10mil": "5",
+          "Settings to add more": ""
+        },
+        "Durabond": {
+          "1/8”": "6",
+          "1/4”": "9",
+          "Settings to add more": ""
+        },
+        "FoamUltraboard": {
+          "Foam": "50",
+          "Thick": "15.4",
+          "Thin": "5",
+          "Settings to add more": ""
+        },
+        "Sintra": {
+          "3mm": "3.50",
+          "6mm": "6",
+          "1/2”": "11"
+        },
+        "Magnet": {
+          "Magnet 13oz": "36",
+          "Syosset price": "30"
+        },
+        "MDO": {
+          "1/2”": "6",
+          "3/4”": "8"
+        },
+        "Canvas": {
+          "20": "25"
+        },
+        "Steel": {
+          "22gauge": "7.5"
+        },
+        "Styrene ": {
+          ".040": "13.44"
+        },
+        "Styrene pieces": {
+          ".040": "71.86"
+        },
+        "Komacel": {
+          "1": "9.50"
+        }
+      },
+      "markupPercentage": "0",
+      "taxPercentage": "0",
+      "cleaningServicePrice": "15",
+      "companyInfo": {
+        "companyName": "Your company name",
+        "address": "Company Address",
+        "phone": "User Phone",
+        "email": "User email",
+        "website": "Your website",
+        "logoUri": ""
+      },
+      "laborRates": [
+        {
+          "id": "1788350788301",
+          "name": "On foot",
+          "rate": "75"
+        },
+        {
+          "id": "1788350808303",
+          "name": "Ladders up to 18ft",
+          "rate": "150"
+        },
+        {
+          "id": "1788350828655",
+          "name": "Electrical work",
+          "rate": "150"
+        },
+        {
+          "id": "1788350874956",
+          "name": "Truck operator",
+          "rate": "200"
+        },
+        {
+          "id": "1788350902506",
+          "name": "Day rate (1hr)",
+          "rate": "250"
+        }
+      ],
+      "adaSigns": {
+        "materialPricing": {
+          "Polycarbonate": {
+            "1/8\"": "195",
+            "1/4\"": "225",
+            "3/8\"": "250"
+          },
+          "Acrylic": {
+            "1/8\"": "180",
+            "1/4\"": "210",
+            "3/8\"": "235"
+          },
+          "Aluminum": {
+            "1/8\"": "260",
+            "1/4\"": "300",
+            "3/8\"": "340"
+          }
+        },
+        "mountingPricing": {
+          "none": "0",
+          "dsTape": "1.50",
+          "aluminumPins": "1",
+          "standOffs": "12"
+        }
+      },
+      "mounting": {
+        "pins": ".55"
+      },
+      "thickness": {
+        "thirtyTwo": "25",
+        "forty": "26",
+        "sixtyThree": "27",
+        "eighty": "28"
+      },
+      "awnings": {
+        "fabrics": {
+          "Sunbrella": "14",
+          "Colleybrite": "16"
+        },
+        "frames": {
+          "Welded aluminum": "22",
+          "Galvanized steel": "18"
+        },
+        "graphics": {
+          "Printed/Painted": "15",
+          "Cut-out": "10"
+        },
+        "lighting": {
+          "LED strip": "18"
+        },
+        "extras": {
+          "Remove old awning": "450",
+          "Lift rental": "450",
+          "Permit / engineering": "1200",
+          "Fascia flashing": "250"
+        },
+        "valances": {
+          "Straight": "6",
+          "Scalloped": "12",
+          "Wave": "12",
+          "Box/None": "0"
+        },
+        "wastePercent": "15",
+        "minCharge": "1500",
+        "downlightingPerFoot": "30",
+        "eggCratePerSqft": "8",
+        "fabricRollWidthIn": "60",
+        "minimumJobCharge": "2500",
+        "rollWidthSeeded": true,
+        "seeded": true,
+        "materialsSeeded": true,
+        "colleybriteSeeded": true,
+        "graphicMethodsSeeded": true,
+        "valancesSeeded": true
+      },
+      "lightbox": {
+        "faces": {
+          "Polycarbonate": "16",
+          "Acrylic": "12",
+          "Flex Face": "14"
+        },
+        "graphics": {
+          "Translucent vinyl": "10",
+          "Digital print": "12",
+          "None": "0"
+        },
+        "extrusion": {
+          "4\" aluminum": "32",
+          "6\" aluminum": "42"
+        },
+        "leds": {
+          "Standard LED": "12",
+          "High-output LED": "16"
+        },
+        "extras": {
+          "Disconnect / photocell / UL kit": "250",
+          "Electrical hookup": "450",
+          "Lift rental": "450",
+          "Permit": "650",
+          "Remove old sign": "400",
+          "Pole or wall bracket": "350"
+        },
+        "backPanelPerSqft": "8",
+        "powerSupplyPrice": "120",
+        "powerSupplyCoverage": "20",
+        "wastePercent": "15",
+        "shapedUpcharge": "25",
+        "minCharge": "1200",
+        "seeded": true
+      }
+    }
+  },
+  "adaSigns": {
+    "materialPricing": {
+      "Polycarbonate": {
+        "1/8\"": "195",
+        "1/4\"": "225",
+        "3/8\"": "250"
+      },
+      "Acrylic": {
+        "1/8\"": "180",
+        "1/4\"": "210",
+        "3/8\"": "235"
+      },
+      "Aluminum": {
+        "1/8\"": "260",
+        "1/4\"": "300",
+        "3/8\"": "340"
+      }
+    },
+    "mountingPricing": {
+      "none": "0",
+      "dsTape": "1.50",
+      "aluminumPins": "1",
+      "standOffs": "12"
+    }
+  },
+  "mounting": {
+    "pins": ".55"
+  },
+  "thickness": {
+    "thirtyTwo": "25",
+    "forty": "26",
+    "sixtyThree": "27",
+    "eighty": "28"
+  },
+  "awnings": {
+    "fabrics": {
+      "Sunbrella": "14",
+      "Colleybrite": "16"
+    },
+    "frames": {
+      "Welded aluminum": "22",
+      "Galvanized steel": "18"
+    },
+    "graphics": {
+      "Printed/Painted": "15",
+      "Cut-out": "10"
+    },
+    "lighting": {
+      "LED strip": "18"
+    },
+    "extras": {
+      "Remove old awning": "450",
+      "Lift rental": "450",
+      "Permit / engineering": "1200",
+      "Fascia flashing": "250"
+    },
+    "valances": {
+      "Straight": "6",
+      "Scalloped": "12",
+      "Wave": "12",
+      "Box/None": "0"
+    },
+    "wastePercent": "15",
+    "minCharge": "1500",
+    "downlightingPerFoot": "30",
+    "eggCratePerSqft": "8",
+    "fabricRollWidthIn": "60",
+    "minimumJobCharge": "2500",
+    "rollWidthSeeded": true,
+    "seeded": true,
+    "materialsSeeded": true,
+    "colleybriteSeeded": true,
+    "graphicMethodsSeeded": true,
+    "valancesSeeded": true
+  },
+  "lightbox": {
+    "faces": {
+      "Polycarbonate": "16",
+      "Acrylic": "12",
+      "Flex Face": "14"
+    },
+    "graphics": {
+      "Translucent vinyl": "10",
+      "Digital print": "12",
+      "None": "0"
+    },
+    "extrusion": {
+      "4\" aluminum": "32",
+      "6\" aluminum": "42"
+    },
+    "leds": {
+      "Standard LED": "12",
+      "High-output LED": "16"
+    },
+    "extras": {
+      "Disconnect / photocell / UL kit": "250",
+      "Electrical hookup": "450",
+      "Lift rental": "450",
+      "Permit": "650",
+      "Remove old sign": "400",
+      "Pole or wall bracket": "350"
+    },
+    "backPanelPerSqft": "8",
+    "powerSupplyPrice": "120",
+    "powerSupplyCoverage": "20",
+    "wastePercent": "15",
+    "shapedUpcharge": "25",
+    "minCharge": "1200",
+    "seeded": true
+  }
+}

@@ -761,3 +761,17 @@ dialog.lightbox .close {
 }
 [data-theme="light"] .staticrypt-error { color: #7851A9; }
 [data-theme="light"] dialog.lightbox::backdrop { background: rgba(28, 28, 28, 0.86); }
+
+.starter { max-width: 40rem; }
+.starter h2 { margin-top: 2.4rem; }
+.disclaimer {
+  margin-top: 1.75rem;
+  padding: 0.9rem 1rem;
+  border-left: 4px solid var(--purple);
+  background: rgba(120, 81, 169, 0.1);
+  color: var(--muted);
+}
+[data-theme="light"] .disclaimer {
+  background: #F1ECF8;
+  color: #4a5560;
+}
